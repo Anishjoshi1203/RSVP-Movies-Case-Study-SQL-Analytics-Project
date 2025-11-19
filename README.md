@@ -5,13 +5,12 @@ Analyze movie releases from 2017–2019
 Identify top genres, actors, directors, and production houses
 Study ratings, vote patterns, and movie performance
 Provide actionable insights for business decision-making
-Tech Stack
 
-MySQL
-SQL Joins, CTEs, Window Functions, Aggregations
+Tech Stack:
+MySQL SQL Joins, CTEs, Window Functions, Aggregations
 Schema: movie, genre, ratings, names, role_mapping, director_mapping
 
-Key Insights
+Key Insights:
 Drama is the most produced genre with 4,285 movies
 In 2019, USA & India together produced 1,059 movies
 Kirket is the highest-rated movie (Rating: 10)
